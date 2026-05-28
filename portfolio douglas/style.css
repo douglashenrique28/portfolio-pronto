@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* COR DO CABEÇALHO */
+header {
+  background-color: #00040a; /* Cor de fundo */
+  color: white;              /* Cor do texto */
+  padding: 20px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #0c0c0c;
+}
+
+.foto-perfil {
+    width: 180px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+
+ }
+ /* Menu */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu li a {
+    color: rgb(248, 244, 244);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Botão */
+button {
+    background-color: rgb(245, 241, 241);
+    color: #050608;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.dark-mode{
+  background-color: #121212;
+  color: white;
+}
+
+button:hover {
+    background-color: #ecdfdf;
+}
+
+
+.secao {
+    background-color: rgb(69, 71, 194);
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    /* Lista */
+.lista-habilidades {
+    line-height: 30px;
+}
+
+/* Link */
+.link-voltar {
+    color: #f70505;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Modo escuro feito com JavaScript */
+.modo-escuro {
+    background-color: #111827;
+    color: white;
+}
+
+.modo-escuro .secao {
+    background-color: #1f2937;
+    color: white;
+}
+
+.modo-escuro header {
+    background-color: #000000;
+}
+
+.modo-escuro footer {
+    background-color: #000000;
+
+}
